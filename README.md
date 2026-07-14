@@ -5,7 +5,7 @@ Frontend Engineer (targeting Frontend / Full-Stack roles), based in Jakarta, Ind
 - Currently building a portfolio project in React - check back soon
 - Stack: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Python, PHP, Java, PostgreSQL
 - Information Systems graduate, Universitas Indonesia
-- Reach me on [LinkedIn](https://www.linkedin.com/in/farhanahmad-primaditya-01a482148) or farhan.primaditya@gmail.com
+- Reach me on [LinkedIn](https://www.linkedin.com/in/farprima) or farhan.primaditya@gmail.com
 
 **Featured projects**
 - [TA_C02_5](https://github.com/farprima/TA_C02_5) - corporate inventory & request management system (technical lead, Spring Boot + JavaScript)
