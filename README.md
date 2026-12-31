@@ -2,7 +2,7 @@
 
 Software Engineer (Forward Deployed) | AI Agents, Full-Stack, DevOps
 
-Jakarta, Indonesia · [LinkedIn](https://www.linkedin.com/in/farprima) · farhan.primaditya@gmail.com
+Jakarta, Indonesia · [farprima.com](https://farprima.com) · [LinkedIn](https://www.linkedin.com/in/farprima) · farhan.primaditya@gmail.com
 
 ---
 
